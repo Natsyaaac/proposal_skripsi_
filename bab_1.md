@@ -88,15 +88,15 @@ Bagaimana merancang dan membangun sistem informasi penerimaan murid baru (SPMB) 
 C.	Pembatasan Masalah 
 Batasan masalah dalam penelitian ini sebagai berikut:
 1.	Sistem melayani calon murid baru MIS Miftahul Huda, baik dari TK/RA maupun yang belum bersekolah, dengan orang tua atau wali sebagai pendaftar dan panitia sebagai admin. Sistem tidak mencakup murid lama dan murid pindahan dari sekolah lain.
-2.	Peneliti membangun sistem berbasis website dengan bahasa pemrograman TypeScript, Next.js sebagai framework, Supabase sebagai basis data, layanan autentikasi login, dan penyimpanan berkas, Vercel sebagai hosting, GitHub sebagai repositori kode dan penjadwal tugas otomatis melalui GitHub Actions, Visual Studio Code sebagai IDE, Playwright sebagai alat pengujian blackbox, dan WhatsApp API sebagai saluran notifikasi ke orang tua
+2.	Peneliti membangun sistem berbasis website dengan bahasa pemrograman TypeScript, Next.js sebagai framework, Supabase sebagai basis data, layanan autentikasi login, dan penyimpanan berkas, Vercel sebagai hosting, GitHub sebagai repositori kode dan pemicu agar layanan Supabase dan Vercel tetap aktif melalui GitHub Actions, Visual Studio Code sebagai IDE, Playwright sebagai alat pengujian blackbox, dan WhatsApp API sebagai saluran notifikasi ke orang tua.
 3.	Pendaftaran berlangsung daring oleh orang tua dan luring melalui admin, yang memasukan data pendaftar ke sistem. Sistem mencakup login, pendaftaran daring, pendaftaran luring oleh admin, unggah berkas, verifikasi kelengkapan, notifikasi WhatsApp, status pendaftaran, pembentukan data peserta didik baru, ekspor data per kelas ke Excel atau CSV. Sistem Menyusun usulan pembagian kelas berdasarkan asal TK/RA dan jenis kelamin dengan maksimal 30 murid per kelas, dan admin dapat memindahkan murid antarkelas.
-4.	Sistem tidak memuat pembayaran daftar ulang sekolah tidak memungutj biaya pendaftaran, tidak mengadakan daftar ulang, dan menerima semua pendaftar. Verifikasi admin hanya memeriksa kelengkapan berkas.
+4.	Sistem tidak memuat pembayaran karena sekolah tidak memungut biaya pendaftaran dan tidak mengadakan daftar ulang, Sekolah menerima semua pendaftar, dan verifikasi admin hanya memeriksa kelengkapan berkas.
 D.	Tujuan Penelitian
 Tujuan peneliti dalam penelitian ini adalah merancang dan membangun sistem informasi penerimaan murid baru (SPMB) dan pengelolaan data peserta didik baru berbasis website.
 E.	Kegunaan Penelitian 
-1.	Bagi MIS Miftahul Huda, Penelitian ini diharapkan membantu panitia pendaftaran mengumpulkan data pendaftar dari pendaftaran daring maupun luring dalam satu sistem,  pembagian kelas, dan mengekspor data tersebut menjadi file CSV 
-2.	Bagi orang tua calon murid, penelitian ini diharapkan memudahkan orang tua mengunggah berkas pendaftaran melalui website, memantau status pendaftaran, dan melihat hasil penerimaan
-3.	Bagi peneliti, penelitian ini diharapkan membantu peneliti mengerti tahapan metode Waterfall, yaitu analisis, perancangan, implementasi, pengujian, dan pemeliharaan, melalui pembangunan sistem yang menjawab rumusan masalah
+1.	Bagi MIS Miftahul Huda, penelitian ini diharapkan membantu panitia pendaftaran mengumpulkan data pendaftar dari pendaftaran daring maupun luring dalam satu sistem, menyusun usulan pembagian kelas, dan mengekspor data peserta didik ke Excel atau CSV.
+2.	Bagi orang tua calon murid, penelitian ini diharapkan memudahkan orang tua mengunggah berkas pendaftaran melalui website dan memantau status pendaftaran hingga berkas dinyatakan lengkap.
+3.	Bagi peneliti, penelitian ini diharapkan membantu peneliti mengerti tahapan metode Waterfall, yaitu analisis, perancangan, implementasi, pengujian, dan pemeliharaan, melalui pembangunan sistem yang menjawab rumusan masalah.
 F.	Metodologi Penelitian
 1.	Jenis Penelitian 
 Penelitian ini menerapkan jenis penelitian kualitatif deskriptif. Anggraenita dkk. (2026: 202)  menyatakan bahwa metode deskriptif digunakan untuk "menggambarkan kondisi nyata di lapangan secara sistematis dan faktual". Berdasarkan pendapat tersebut, penelitian kualitatif deskriptif menguraikan kondisi yang diteliti dalam bentuk penerimaan murid baru di MIS Miftahul Huda melalui pengamatan langsung dan wawancara dengan A. Syahidi, selaku panitia pendaftaran. Hasilnya menjadi dasar peneliti merumuskan kebutuhan sistem SPMB.
@@ -121,15 +121,15 @@ Asyahadi ([2025]: [5])
 
 Tahapan pengembangan sistem dalam penelitian ini: 
 a.	Analisis (Analysis) 
-Peneliti mengidentifikasi kebutuhan sistem lewat pengamatan dan wawancara dengan A. Syahidi selaku panitia pendaftaran, tentang alur pendaftaran murid baru yang berjalan. Hasilnya berupa kebutuhan sistem: login, pendaftaran daring, pendaftaran luring oleh admin, unggah berkas, verifikasi kelengkapan, notifikasi WhatsApp, status pendaftaran, pembentukan data peserta didik baru, usulan pembagian kelas, ekspor data per kelas ke Excel atau CSV.
+Peneliti mengidentifikasi kebutuhan sistem lewat pengamatan dan wawancara dengan A. Syahidi selaku panitia pendaftaran, tentang alur pendaftaran murid baru yang berjalan. Hasilnya berupa kebutuhan sistem: login, pendaftaran daring, pendaftaran luring oleh admin, unggah berkas, verifikasi kelengkapan, notifikasi WhatsApp, status pendaftaran, pembentukan data peserta didik baru, usulan pembagian kelas, pemindahan murid antarkelas, dan ekspor data per kelas ke Excel atau CSV.
 b.	Perancangan (Design)
-Peneliti menyusun desain sistem berdasarkan hasil analisis, yaitu struktur basis data dan alur sistem Entity Relationship Diagram (ERD),  serta tampilan antarmuka dengan rancangan halaman (mockup). Desain ini memberi gambaran sistem yang akan dibangun sebelum peneliti menulis kode 
+Peneliti menyusun desain sistem berdasarkan hasil analisis, yaitu struktur basis data dengan Entity Relationship Diagram (ERD), alur sistem dengan flowchart dan Unified Modeling Language (UML) berupa diagram aktivitas, serta tampilan antarmuka dengan rancangan halaman (mockup). Desain ini memberi gambaran sistem yang akan dibangun sebelum peneliti menulis kode.
 c.	Implementasi (Coding) 
-Peneliti menerjemahkan hasil perancangan ke dalam kode program. Peneliti membangun antarmuka dan fitur sistem dengan Next.js, menyimpan data dan dokumen di Supabase, dan menayangkan website melalui Vercel. Hasil tahap ini adalah website SPMB yang berjalan dan memenuhi kebutuhan pada tahap analisis
+Peneliti menerjemahkan hasil perancangan ke dalam kode program. Peneliti membangun antarmuka dan fitur sistem dengan Next.js, menyimpan data dan dokumen di Supabase, dan menayangkan website melalui Vercel. Hasil tahap ini adalah website SPMB yang berjalan dan memenuhi kebutuhan pada tahap analisis.
 d.	Pengujian (Testing)
-Peneliti menguji seluruh fitur dengan black box testing, yaitu pengujian yang memeriksa fungsi sistem dari masukan dan keluaranya tampa melihat kode program, dengan Playwright sebagai alat pengujiannya. Peneliti menguji pendaftaran, unggah berkas, verifikasi kelengkapan, notifikasi WhatsApp, status pendaftaran, pembentukan data peserta didik baru, usulan pembagian kelas, ekspor data per kelas ke Excel atau CSV dan mencatat hasil tiap fitur sebagai sesuai atau tidak sesuai.
+Peneliti menguji seluruh fitur dengan black box testing, yaitu pengujian yang memeriksa fungsi sistem dari masukan dan keluarannya tanpa melihat kode program, dengan Playwright sebagai alat pengujiannya. Peneliti menguji login, pendaftaran daring, pendaftaran luring oleh admin, unggah berkas, verifikasi kelengkapan, notifikasi WhatsApp, status pendaftaran, pembentukan data peserta didik baru, usulan pembagian kelas, pemindahan murid antarkelas, dan ekspor data per kelas ke Excel atau CSV, lalu mencatat hasil tiap fitur sebagai sesuai atau tidak sesuai.
 e.	Pemeliharaan (Maintenance) 
-Pemeliharaan adalah tahap terakhir metode Waterfall, yang dikerjakan setelah sistem selesai diuji. Peneliti memperbaiki kesalahan yang muncul saat sistem dipakai dan menyesuaikan sistem bila kebutuhan sekolah berubah, misalnya perubahan persyaratan atau alur pendaftaran. Peneliti mencatat setiap perbaikan dan menguji ulang bagian yang diubah sebelum sistem dipakai Kembali
+Pemeliharaan adalah tahap terakhir metode Waterfall, yang dikerjakan setelah sistem selesai diuji. Peneliti memperbaiki kesalahan yang muncul saat sistem dipakai dan menyesuaikan sistem bila kebutuhan sekolah berubah, misalnya perubahan persyaratan atau alur pendaftaran. Peneliti mencatat setiap perbaikan dan menguji ulang bagian yang diubah sebelum sistem dipakai kembali.
 G.	Teknik Pengumpulan Data 
 1.	Studi Lapangan 
 Studi lapangan (field research) ialah pengumpulan data yang dilakukan di lapangan dengan teknik seperti observasi, wawancara, dan dokumentasi (Ahmad & Laha, 2020:65). Dalam pelaksanaannya, teknik ini dilakukan dengan menggunakan beberapa pendekatan tertentu: 
@@ -151,21 +151,10 @@ Bab II memuat kajian teori yang relevan dengan permasalahan penelitian dan penel
 BAB III GAMBARAN UMUM ORGANISASI
 Bab III menguraikan sejarah singkat, lokasi, struktur organisasi, dan manajemen organisasi MIS Miftahul Huda, kemudian analisis sistem yang berjalan, kebutuhan sistem, dan analisis dokumen.
 BAB IV HASIL PENELITIAN DAN PEMBAHASAN
-Bab IV menjadi bab inti. Peneliti memaparkan hasil tiap tahap Waterfall, yaitu analisis, perancangan, implementasi, dan pengujian. Perancangan sistem yang diusulkan mencakup aliran informasi, flowchart, ERD, mockup, UML, diagram aktivitas, bagan alir dokumen, rancangan database, analisis kebutuhan sumber daya, serta rancangan input dan output. Implementasi memuat tampilan website SPMB yang sudah dibangun, dan pengujian memuat hasil black box testing dengan Playwright. Pembahasan program yang diusulkan menutup bab ini.
+Bab IV menjadi bab inti. Peneliti memaparkan hasil tiap tahap Waterfall, yaitu analisis, perancangan, implementasi, dan pengujian. Perancangan sistem yang diusulkan mencakup aliran informasi, flowchart, ERD, mockup, UML, diagram aktivitas, use case diagram, rancangan database, analisis kebutuhan sumber daya, serta rancangan input dan output. Implementasi memuat tampilan website SPMB yang sudah dibangun, dan pengujian memuat hasil black box testing dengan Playwright. Pembahasan program yang diusulkan menutup bab ini.
 BAB V SIMPULAN DAN SARAN
 Bab V berisi simpulan dari hasil penelitian yang sudah dirancang dan dibangun, serta saran bagi peneliti dan pembaca agar penelitian berikutnya lebih baik.
 DAFTAR LITERATUR
 LAMPIRAN
 
- 
-DAFTAR PUSTAKA
-Abid Athananda Azis, & Apriade Voutama. (2025). Rancangan Sistem Monitoring Siswa Berbasis Web Dengan Metode Waterfall. Jurnal Informatika dan Teknik Elektro Terapan, 13(3). https://doi.org/10.23960/jitet.v13i3.6676
-Ahmad, B., & Saleh, M. (2020). Penerapan Studi Lapangan Dalam Meningkatkan Kemampuan Analisis Masalah (Studi Kasus Pada Mahasiswa Sosiologi Iisip Yapis Biak).
-Anggraenita, W., Hadiwijaya, R. Z., & Syahril Sidik, G. (2026). Analisis Peran Guru Dalam Meningkatkan Motivasi Belajar Siswa (Kualitatif Deskriptif Pada Kelas Iv Sd Dalam Pembelajaran Bahasa Indonesia).
-Anisa, D., Faizal, M. N., Ardiansyah, M., & Hasibuan, N. P. (2026). Rancang Bangun Sistem Informasi Penerimaan Murid Baru (SPMB) Berbasis Serverless Menggunakan Google Apps Script dengan Model Waterfall pada SDN Kampung Bambu 1 Kabupaten Tangerang. JRIIN : Jurnal Riset Informatika dan Inovasi, 4(5). https://jurnalmahasiswa.com/index.php/jriin
-Asyahadi, R. T. (2025). Rancang Bangun Sistem Informasi Website Rental Mobil Samboga dengan Framework Codeigniter.
-Haki, R. T., & Afriyadi, H. (2026). Perancangan Sistem Informasi Penerimaan Peserta Didik Baru (PPDB) Berbasis Web di MIS Nurul Iman Pematang Gajah Muaro Jambi. 18(2), 114–128. https://doi.org/10.53564/carvay33
-Nopem, S., Harpad, B., & Zakariyya Rasyad, R. (2026). Rancang Bangun Aplikasi Pengingat Saat Teduh Harian Berbasis Android Menggunakan Model Waterfall Design and Development of an Android-Based Daily Devotional Reminder Application Using the Waterfall Model. Media Online), 6(6), 2556–2566. https://doi.org/10.47065/bulletincsr.v6i6.1392
-Sekar Sari, A., Aprisilia, N., Fitriani, Y., & Kata Kunci, A. (2025). Indonesian Research Journal on Education Teknik Pengumpulan Data dalam Penelitian Kualitatif: Observasi, Wawancara, dan Triangulasi. Dalam Indonesian Research Journal on Education (Vol. 5). https://irje.org/index.php/irje
-Utami, T. H., Sa’diyah, H., Metode, F. M., Data, P., Demagogi, K., & Munawwarah, F. (2025). Metode Pengumpulan Data Kualitatif. 3(3). https://doi.org/10.61166/demagogi.v3i3.79
  
