@@ -221,3 +221,18 @@ Unduh: https://ejournal.itn.ac.id/jati/article/download/19260/10220
 Penulis: Nazilatul Rizki, Prastuti Sulistyorini, Nurul Amalia
 Jurnal: JATI (Jurnal Mahasiswa Teknik Informatika)
 Daftar pustaka (APA 7): Rizki, N., Sulistyorini, P., & Amalia, N. (2026). Perancangan antarmuka sistem informasi pelaporan produksi perikanan perairan umum daratan menggunakan metode Rapid Application Development (RAD) di DKP Kota Pekalongan. JATI (Jurnal Mahasiswa Teknik Informatika), 10(5), 8832–8838. https://doi.org/10.36040/jati.v10i5.19260
+
+
+Implementasi Black Box Testing Pada Aplikasi Pemesanan Makanan
+OKTAL : Jurnal Ilmu Komputer dan Sains / CV. Multi Kreasi Media
+DOI:
+Unduh: https://journal.mediapublikasi.id/index.php/oktal/article/view/1241
+Daftar pustaka (APA 7): Hardiansyah, Hendayani, M., Herlambang, I. A., Rezki, A. N., & Saifudin, A. (2022). Implementasi Black Box Testing Pada Aplikasi Pemesanan Makanan. OKTAL : Jurnal Ilmu Komputer Dan Sains, 1(12), 2210–2214. https://journal.mediapublikasi.id/index.php/oktal/article/view/1241
+
+
+Judul: Pengujian Aplikasi Berbasis Web Data Ska Menggunakan Metode Black Box Testing
+Jurnal / Penerbit: COSMIC Jurnal Teknik / AIRA
+Bagian: 3. Hasil dan Pembahasan
+DOI: https://doi.org/10.55537/cosmic
+Unduh: https://journal.aira.or.id/cosmic/article/download/760/259/3034
+Daftar pustaka (APA 7): Ginting, M. P. A., & Lubis, A. S. (2024). Pengujian aplikasi berbasis web Data SKA menggunakan metode black box testing. COSMIC Jurnal Teknik, 2(1), 41–48. https://doi.org/10.55537/cosmic

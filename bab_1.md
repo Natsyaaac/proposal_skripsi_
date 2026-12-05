@@ -120,6 +120,8 @@ Waterfall termasuk pendekatan linier atau sekuensial dalam SDLC. Pengembang masu
 
 
 
+
+	
 Asyahadi ([2025]: [5])
  	
 Tahapan pengembangan sistem dalam penelitian ini: 
