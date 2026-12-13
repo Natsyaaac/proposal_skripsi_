@@ -127,7 +127,6 @@ Pendekatan inilah yang peneliti gunakan sebagai metode pengembangan sistem untuk
 
 
 
-Asyahadi ([2025]: [5])
 
 Tahapan pengembangan sistem dalam penelitian ini: 
 a.	Analisis (Analysis) 
@@ -144,7 +143,8 @@ G.	Teknik Pengumpulan Data
 1.	Studi Lapangan 
 Teknik pengumpulan data penelitian ini adalah dengan melakukan studi lapangan. Menurut Ahmad & Laha (2020: 65) "studi lapangan (field research) adalah pengumpulan data secara langsung ke lapangan dengan mempergunakan teknik pengumpulan data seperti observasi, wawancara, dan dokumentasi". Dalam pelaksanaannya, teknik ini dilakukan dengan menggunakan beberapa pendekatan tertentu:
 a.	Observasi
-Pendekatan pertama yang dilakukan dalam pengumpulan data pada penelitian ini adalah observasi. Terkait pengertian observasi, Utami dkk. (2025: 136)  menjelaskan sebagai berikut:
+Pendekatan pertama yang dilakukan dalam pengumpulan data pada penelitian ini adalah observasi. Terkait pengertian observasi,
+Utami dkk. (2025: 136)  menjelaskan sebagai berikut:
 Observasi berasal dari kata dalam bahasa Latin yang berarti mengamati dan memberi perhatian. Secara umum, observasi merujuk pada aktivitas mengamati fenomena dengan teliti, mencatat peristiwa yang terjadi, serta menganalisis hubungan antar elemen yang terdapat dalam fenomena tersebut.
 
 Dalam penelitian ini, peneliti melihat sistem pendaftaran yang sudah berjalan di MIS Miftahul Huda dan mencatat proses penginputan data murid baru dan mengamati hubungan pendaftaran online ini dengan kebutuhan dari panitia pendaftaran di MIS Miftahul Huda.
