@@ -32,37 +32,32 @@ A.	Kajian Teori Yang Relevan
 1.	Rancang Bangun
 Sebelum sistem dibangun secara teknis, diperlukan proses perancangan dan rancang bangun agar arah pengembangan perangkat lunak terarah sesuai kebutuhan. Terkait hal tersebut, Surya & Kurniawan (2024: 1249)  mengemukakan bahwa "perancangan merupakan proses penting dalam pembuatan program. Tujuannya adalah untuk memberikan gambaran yang jelas dan lengkap kepada pemogram dan ahli teknik yang terlibat". Dalam pengembangan situs web SPMB di MIS Miftahul Huda, peneliti memerlukan tahap perancangan sebelum masuk ke tahap pembuatan. 
 Sejalan dengan hal tersebut, Sukmawati dkk. (2025: 331-332)  menjelaskan bahwa "rancang bangun sering kali mengacu pada tahap awal pengembangan sistem atau perangkat lunak yang meliputi analisis kebutuhan, desain sistem, dan perencanaan implementasi". Dengan begitu, peneliti merumuskan hasil analisis kebutuhan situs web SPMB di MIS Miftahul Huda, mendesain antar muka website, merancang sistem, fitur pendaftaran, serta implementasi pengelolaan data murid baru yang terstruktur. 
-
 2.	Sistem Informasi
 Sebuah sistem tidak berjalan secara terpisah, melainkan terdiri atas rangkaian proses kerja yang saling terhubung untuk mencapai tujuan tertentu. Berkaitan dengan hal tersebut, menyatakan
 Surya & Kurniawan (2024: 1249)   bahwa : 
 pengertian sistem berdasarkan pendekatan yang menekankan pada prosedur adalah suatu jaringan kerja dari prosedur-prosedur yang saling berhubungan, berkumpul bersama-sama untuk melakukan kegiatan atau untuk menyelesaikan suatu sasaran tertentu. 
 
-Pada situs web SPMB di MIS Miftahul Huda saling berhubungan antar penerimaan murid baru dan pengelolaan peserta didik baru, karna setelah murid diterima oleh sekolah data akan langsung tersimpan dan terkumpul untuk digunakan panitiia selanjutnya dalam pengelolaan peserta didik.
+Pada situs web SPMB di MIS Miftahul Huda saling berhubungan antar penerimaan murid baru dan pengelolaan peserta didik baru, karna setelah murid diterima oleh madrasah data akan langsung tersimpan dan terkumpul untuk digunakan panitia selanjutnya dalam pengelolaan peserta didik.
 Agar keterhubungan data dan proses tersebut dapat dikelola secara terarah, organisasi membutuhkan dukungan sistem informasi yang memadai. Dalam hal ini, 
 Akbar & Nasution (2023: 2)  menjelaskan bahwa :  
 peran sistem informasi adalah membantu mengendalikan dan mengatur aktivitas subsistem dalam organisasi, membantu organisasi mencapai tujuannya, serta memenuhi kebutuhan anggotanya dalam menghasilkan dan mengakses informasi. 
 
 Melalui pengelolaan yang terkendali ini, orang tua calon murid juga dapat mengakses informasi pendaftaran dan pengumuman berkas diterima terkait status pendaftaran putra-putrinya dengan lebih mudah. dan panitia juga mudah dalam mengatur data peserta didik yang sudah diterima.
-
 3.	Sistem Penerimaan Murid Baru (SPMB)
-Dalam penyelenggaraan layanan pendidikan, mekanisme penerimaan peserta didik baru perlu diatur secara terarah sekaligus selaras dengan kebijakan pendidikan yang berlaku. Terkait hal tersebut, Antoni dkk. (2026: 8493)  menjelaskan bahwa "Sistem Penerimaan Murid Baru (SPMB) merupakan suatu mekanisme yang dirancang untuk mengelola proses penerimaan siswa baru di lembaga pendidikan, khususnya di tingkat sekolah menengah". Sejalan dengan itu, 
+Dalam penyelenggaraan layanan pendidikan, mekanisme penerimaan peserta didik baru perlu diatur secara terarah sekaligus selaras dengan kebijakan pendidikan yang berlaku. Terkait hal tersebut, Antoni dkk. (2026: 8493)  menjelaskan bahwa "Sistem Penerimaan Murid Baru (SPMB) merupakan suatu mekanisme yang dirancang untuk mengelola proses penerimaan murid baru di lembaga pendidikan, khususnya di tingkat sekolah". Sejalan dengan itu, 
 Shofwani dkk. (2025: 539) mengemukakan bahwa:  
 Kebijakan Sistem Penerimaan Murid Baru (SPMB) yang diterapkan di Indonesia untuk tahun ajaran 2025/2026 merupakan upaya untuk meningkatkan akses pendidikan yang lebih adil dan merata dengan fokus pada keadilan, transparansi, dan pemerataan pendidikan di seluruh wilayah. 
 
 Mengikuti alur tersebut, sistem SPMB MIS Miftahul Huda menerima pendaftaran luring melalui admin dan pendaftaran daring dari orang tua, mengunggah berkas, memverifikasi kelengkapan, mengirim notifikasi WhatsApp, memantau status pendaftaran, membentuk data peserta didik baru, lalu mengekspor data per kelas ke format Excel atau CSV. Sistem ini menyusun usulan pembagian kelas berdasar asal TK/RA dan jenis kelamin, dengan kapasitas tiap kelas paling banyak 30 murid.
-
-
-
 4.	Pengelolaan Data Peserta Didik
-Proses penerimaan siswa baru menjadi titik awal penyelenggaraan layanan murid yang perlu dikelola secara terarah sebelum berlanjut ke tahap pembinaan dan administrasi berikutnya. Terkait hal tersebut, Kodarasi dkk. (2023: 225) menyatakan bahwa "penerimaan peserta didik baru adalah kegiatan pertama yang dilakukan dalam sebuah lembaga pendidikan kepada calon peserta didik baru". Setelah tahap awal tersebut berjalan, madrasah perlu menata keberlanjutan layanan peserta didik agar seluruh proses pembinaan dan administrasi berjalan terarah; dalam hal ini, 
+Proses penerimaan murid baru menjadi titik awal penyelenggaraan layanan murid yang perlu dikelola secara terarah sebelum berlanjut ke tahap pembinaan dan administrasi berikutnya. Terkait hal tersebut, Kodarasi dkk. (2023: 225) menyatakan bahwa "penerimaan peserta didik baru adalah kegiatan pertama yang dilakukan dalam sebuah lembaga pendidikan kepada calon peserta didik baru". Setelah tahap awal tersebut berjalan, madrasah perlu menata keberlanjutan layanan peserta didik agar seluruh proses pembinaan dan administrasi berjalan terarah; dalam hal ini, 
 Kodarasi dkk. (2023: 225) menjelaskan bahwa :
 pengelolaan peserta didik seperti layanan yang memusatkan pada pengaturan, pengawasan dan layanan siswa di kelas dan di luar kelas seperti pendaftaran, pengenalan, dan layanan individual seperti pengembangan keseluruhan kemampuan, kebutuhan, dan minat sampaiia matang di sekolah. 
 
-Di MIS Miftahul Huda, pengelolaan peserta didik berfokus pada data murid yang telah diterima oleh sekolah. Data tersebut digunakan pihak sekolah untuk ditampilkan di dalam website sebagai informasi peserta didik yang diterima, diekspor ke format Excel atau CSV untuk kebutuhan lanjutan, serta dimanfaatkan dalam menyusun usulan pembagian kelas berdasarkan jenis kelamin dengan kapasitas maksimal 30 murid per kelas.
+Di MIS Miftahul Huda, pengelolaan peserta didik berfokus pada data murid yang telah diterima oleh madrasah. Data tersebut digunakan pihak madrasah untuk ditampilkan di dalam website sebagai informasi peserta didik yang diterima, diekspor ke format Excel atau CSV untuk kebutuhan lanjutan, serta dimanfaatkan dalam menyusun usulan pembagian kelas berdasarkan jenis kelamin dengan kapasitas maksimal 30 murid per kelas.
 5.	Website
 Pemanfaatan media digital berbasis peramban mempermudah penyampaian layanan dan informasi kepada masyarakat secara daring. Terkait hal tersebut, Huzaini dkk. (2026: 8658)  menyatakan bahwa "website adalah kumpulan halaman yang saling terhubung yang dapat diakses melalui jaringan internet melalui browser web". MIS Miftahul Huda menerapkan fungsi itu dengan mengalihkan proses pendaftaran ke layanan website penerimaan murid baru dan pengelolaan peserta didik baru.
-Dalam lingkungan pendidikan, kehadiran platform web tidak sekadar menyajikan halaman informasi, melainkan juga menunjang komunikasi dua arah antara sekolah dan wali murid. Berkaitan dengan hal tersebut, Suri dkk. (2025: 17)  menjelaskan bahwa "salah satu bentuk pemanfaatan TIK dalam konteks pendidikan adalah melalui pengembangan website sekolah yang berfungsi sebagai media informasi, komunikasi, dan interaksi antara pihak sekolah dengan masyarakat". Pada website MIS Miftahul Huda, layanan ini mencakup pengunggahan berkas secara daring, pengiriman notifikasi WhatsApp langsung ke ponsel orang tua, dan penayangan informasi peserta didik yang diterima.
+Dalam lingkungan pendidikan, kehadiran platform web tidak sekadar menyajikan halaman informasi, melainkan juga menunjang komunikasi dua arah antara madrasah dan wali murid. Berkaitan dengan hal tersebut, Suri dkk. (2025: 17)  menjelaskan bahwa "salah satu bentuk pemanfaatan TIK dalam konteks pendidikan adalah melalui pengembangan website sekolah yang berfungsi sebagai media informasi, komunikasi, dan interaksi antara pihak sekolah dengan masyarakat". Pada website MIS Miftahul Huda, layanan ini mencakup pengunggahan berkas secara daring, pengiriman notifikasi WhatsApp langsung ke ponsel orang tua, dan penayangan informasi peserta didik yang diterima.
 6.	TypeScript
 Pemanfaatan TypeScript dalam pengembangan aplikasi web modern membantu pengembang menyusun struktur kode yang lebih rapi dan terukur, sehingga proses penulisan maupun pemeliharaan kode dapat berjalan lebih konsisten seiring bertambahnya fitur sistem. 
 Pramesti dkk. (2025: 1130)  menyatakan bahwa : 
@@ -126,6 +121,10 @@ Selain penyimpanan repositori, otomatisasi tahapan pengembangan perangkat lunak 
 
 
 
+
+
+
+
 	
 
 12.	Visual Studio Code 
@@ -140,14 +139,8 @@ Dalam pengembangan website penerimaan murid baru dan pengelolaan peserta didik b
 
 
 
-
-
-
-
-
-
 13.	Waterfall
-Pemilihan model siklus hidup perangkat lunak membantu pengembang menyusun tahapan kerja secara terarah dari awal hingga akhir. Terkait hal tersebut, 
+Pemilihan model siklus hidup perangkat lunak membantu pengembang  tersebut, 
 Syakurrahman & Noviana (2022: 603) menjelaskan bahwa:  
 Model Waterfall adalah model pengembangan perangkat lunak yang paling sering digunakan. Model pengembangan ini bersifat linier dari tahap awal pengembangan sistem yaitu tahap perencanaan sampai tahap akhir pengembangan sistem yaitu tahap pemeliharaan. 
 
@@ -176,22 +169,12 @@ e.	Tahap kelima adalah pemeliharaan. Pihak madrasah merawat website penerimaan m
 
 
 
-
-
-
-
-
-
-
 14.	Flowchart
 Penggambaran urutan kerja secara visual mempermudah penyusun sistem memahami dan menelusuri langkah-langkah dalam suatu proses. Terkait hal tersebut, Maulana dkk. (2025: 200)  menjelaskan bahwa "Flow Chart adalah alat visualisasi yang menggambarkan langkah-langkah atau alur dalam suatu proses". Selain sekadar memperlihatkan urutan langkah, pemetaan alur yang terstruktur juga membantu mengevaluasi celah proses dan merancang tata kerja yang lebih tertata. Berkaitan dengan hal tersebut, 
 Maulana dkk. (2025: 200) menyatakan:
 Flow Chart membantu mengidentifikasi titik-titik lemah dalam proses dan merancang alur yang lebih efisien dan efektif. Flow Chart menggunakan simbol-simbol standar untuk menggambarkan alur: Oval: Menunjukkan awal atau akhir proses. Kotak: Menunjukkan aktivitas atau langkah dalam proses. Belah ketupat: Menunjukkan keputusan atau percabangan alur.
 
 Pada sistem pendaftaran online MIS Miftahul Huda, flowchart membantu pengembang memetakan proses pendaftaran daring dan luring, unggah berkas, verifikasi kelengkapan, notifikasi WhatsApp, dan pembentukan data peserta didik baru, sekaligus membantu pengembang dalam tahap perancangan, pengkodean, dan pengujian pada website Penerimaan Murid Baru (SPMB) dan Pengelolaan Data Peserta Didik Baru di MIS Miftahul Huda.
-
-
-
 
 Table 1. Simbol-simbol Flowchart 
 Simbol 	Nama 	Fungsi 
@@ -228,6 +211,7 @@ Activity Diagram adalah salah satu jenis diagram dalam Unified Modeling Language
 
 Pada sistem informasi Penerimaan Murid Baru (SPMB) dan Pengelolaan Data Peserta Didik Baru berbasis website di MIS Miftahul Huda, activity diagram membantu memetakan urutan proses dari sisi orang tua maupun admin. Dari sisi orang tua, alurnya mencakup proses login, pengisian formulir pendaftaran, pengunggahan berkas, hingga pemantauan informasi peserta yang diterima melalui website. Sementara itu, dari sisi admin, alurnya meliputi verifikasi berkas, pengiriman pesan melalui WhatsApp API, serta pengelolaan daftar murid baru yang diterima untuk pembagian rombongan belajar (rombel) kelas.
 
+
 Table 2. Simbol-simbol Flowchart
 Simbol 		Nama 	Deskripsi 
   		Initial 	Menunjukkan di mana  aliran kerja dimulai. 
@@ -238,6 +222,7 @@ Simbol 		Nama 	Deskripsi
 
 b.	Use Case Diagram 
 Pemetaan peran pengguna membantu pengembang merumuskan kebutuhan fungsional sistem sesuai hak akses masing-masing pihak yang terlibat. Terkait hal tersebut, Fadli dkk. (2025: 16) menjelaskan bahwa "Usecase Diagram adalah salah satu jenis diagram dalam Unified Modeling Language (UML) yang digunakan untuk menggambarkan interaksi antara pengguna (aktor) dengan sistem". Pada sistem informasi Penerimaan Murid Baru (SPMB) dan Pengelolaan Data Peserta Didik Baru berbasis website di MIS Miftahul Huda, use case diagram berfungsi memetakan interaksi antara aktor pengguna yaitu orang tua calon murid dan admin dengan sistem website, sekaligus memperjelas bagaimana setiap tindakan pengguna memicu alur kerja serta respons di dalam sistem.  
+
 
 Table 3. Simbol-simbol Flowchart
 Simbol 	Nama 	Deskripsi 
@@ -254,7 +239,7 @@ Berkaitan dengan hal tersebut
 Rizki dkk. (2026: 8833) menyatakan bahwa:  
 Mockup dipergunakan untuk memberikan pengguna gambaran yang lebih nyata mengenai penampilan sistem sebelum memasuki fase implementasi, sehingga perubahan desain dapat dilakukan lebih awal dengan pengeluaran yang lebih efisien. 
 
-Pada sistem informasi Penerimaan Murid Baru (SPMB) dan Pengelolaan Data Peserta Didik Baru berbasis website di MIS Miftahul Huda, mockup berfungsi sebagai rancangan visual yang menunjukkan gambaran tampilan website kepada pengguna—dalam hal ini kepala sekolah maupun admin panitia—sebelum masuk ke tahap pengkodean, sehingga potensi revisi di tengah maupun setelah proses pengkodean dapat ditekan sejak awal.
+Pada sistem informasi Penerimaan Murid Baru (SPMB) dan Pengelolaan Data Peserta Didik Baru berbasis website di MIS Miftahul Huda, mockup berfungsi sebagai rancangan visual yang menunjukkan gambaran tampilan website kepada pengguna dalam hal ini kepala madrasah maupun admin panitia sebelum masuk ke tahap pengkodean, sehingga potensi revisi di tengah maupun setelah proses pengkodean dapat ditekan sejak awal.
 18.	Black Box Testing
 Peneliti menguji situs web penerimaan murid baru dan pengelolaan peserta didik baru di MIS Miftahul Huda. Pengujian dilakukan ke seluruh fitur situs web mulai dari batas atas sampai batas bawah. Terkait pendekatan pengujian, Hardiansyah dkk. (2022: 2211) menjelaskan bahwa “metode Pengujian black box adalah salah satu metode pengujian perangkat lunak tanpa memperhatikan detail perangkat lunak”. Sementara itu, Ginting & Lubis (2024: 42) menyatakan bahwa "Pengujian Black Box bertujuan untuk memverifikasi bahwa setiap proses beroperasi sesuai dengan kebutuhan yang diinginkan." 
 Untuk menjalankan pengujian, peneliti memakai Playwright pada situs web penerimaan murid baru dan pengelolaan peserta didik baru di MIS Miftahul Huda. Penggunaan framework tersebut sejalan dengan penjelasan Tymoshchuk (dalam Tambunan & Butsianto, 2025: 813) bahwa “Playwright merupakan salah satu framework pengujian modern yang dapat digunakan untuk menguji aplikasi web dinamis.” Peneliti menerapkan pengujian ini untuk memeriksa sistem yang dibangun bagi kebutuhan madrasah dan mengidentifikasi persyaratan dan kemampuan sistem yaitu menentukan.
